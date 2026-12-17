@@ -13,3 +13,5 @@ This year I won a hackathon and made friends there and I'm probably going to do 
 Booki, Team of 3, https://github.com/coderdylanbates/booki
 
 Dead Wheels, Me and a friend https://www.roblox.com/games/98140058772171/Dead-Wheels
+
+CV: https://docs.google.com/document/d/e/2PACX-1vSF7iO0kCps8t7JwlnqFgQkjMABAstrJozq4xQMF_8wp7ZA2DmiNPe3cAFfLgJKsZ5asNVaNO7a1fOL/pub
